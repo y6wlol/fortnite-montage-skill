@@ -1,0 +1,12 @@
+{
+  "name": "fortnite-montage-skill",
+  "description": "A Claude skill that edits gaming montages",
+  "owner": { "name": "fortnite-montage-skill" },
+  "plugins": [
+    {
+      "name": "fortnite-montage",
+      "source": "./",
+      "description": "Turns raw gameplay clips and a song into a finished montage. Asks for your style first."
+    }
+  ]
+}

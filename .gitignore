@@ -1,0 +1,21 @@
+# never publish clips, songs, videos or game files by accident
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.blend
+*.blend1
+*.uasset
+*.psk
+*.fbx
+work/
+timeline*.json
+/project.json
+__pycache__/
+*.pyc
+*.skill
+.DS_Store
+Thumbs.db

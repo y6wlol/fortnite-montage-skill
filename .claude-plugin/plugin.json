@@ -1,0 +1,8 @@
+{
+  "name": "fortnite-montage",
+  "version": "1.0.0",
+  "description": "Turns raw gameplay clips and a song into a finished montage, from a clean edit to a full over edit. Asks for your style first.",
+  "author": { "name": "fortnite-montage-skill" },
+  "license": "MIT",
+  "keywords": ["fortnite", "montage", "video-editing", "gaming", "beat-sync"]
+}
